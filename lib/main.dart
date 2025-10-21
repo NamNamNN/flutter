@@ -3,6 +3,10 @@ import 'package:provider/provider.dart';
 import 'services/user_service.dart';
 import 'models/app_settings.dart';
 import 'login/welcome.dart';
+import 'services/item_service.dart';
+import 'services/supplier_service.dart';
+import 'services/customer_service.dart';
+import 'services/oder_service.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,6 +21,10 @@ class MyApp extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (_) => UserService()),
         ChangeNotifierProvider(create: (_) => AppSettings()),
+        ChangeNotifierProvider(create: (_) => ItemService()),
+        ChangeNotifierProvider(create: (_) => SupplierService()),
+        ChangeNotifierProvider(create: (_) => CustomerService()),
+        ChangeNotifierProvider(create: (_) => OrderService()),
       ],
       child: Consumer<AppSettings>(
         builder: (context, settings, _) {

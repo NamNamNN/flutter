@@ -25,7 +25,7 @@ class SettingPage extends StatelessWidget {
         children: [
           _buildSectionTitle('GIAO DIỆN'),
 
-          // 🔹 Chế độ tối
+          // Chế độ tối
           _buildCard(
             child: SwitchListTile(
               title: const Text('Chế độ tối'),
@@ -37,7 +37,7 @@ class SettingPage extends StatelessWidget {
             ),
           ),
 
-          // 🔹 Cỡ chữ
+          // Cỡ chữ
           _buildCard(
             child: ListTile(
               leading: const Icon(Icons.text_fields, color: Colors.blueAccent),
@@ -51,7 +51,7 @@ class SettingPage extends StatelessWidget {
           const SizedBox(height: 20),
           _buildSectionTitle('THÔNG TIN'),
 
-          // 🔹 Phiên bản
+          // Phiên bản
           _buildCard(
             child: const ListTile(
               leading: Icon(Icons.info, color: Colors.blueAccent),
@@ -65,7 +65,7 @@ class SettingPage extends StatelessWidget {
             child: const ListTile(
               leading: Icon(Icons.person, color: Colors.blueAccent),
               title: Text('Phát triển bởi'),
-              subtitle: Text('Nam Nam'),
+              subtitle: Text('Quách Hữu Nam'),
             ),
           ),
 
@@ -113,7 +113,7 @@ class SettingPage extends StatelessWidget {
     );
   }
 
-  // 📏 Nhãn cỡ chữ
+  // Nhãn cỡ chữ
   String _getFontSizeLabel(double size) {
     if (size < 14) return 'Nhỏ';
     if (size < 16) return 'Trung bình';
@@ -121,7 +121,7 @@ class SettingPage extends StatelessWidget {
     return 'Rất lớn';
   }
 
-  // 🪟 Hộp thoại chọn cỡ chữ
+  // Hộp thoại chọn cỡ chữ
   void _showFontSizeDialog(BuildContext context, AppSettings settings) {
     showDialog(
       context: context,

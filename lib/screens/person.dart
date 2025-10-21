@@ -4,6 +4,7 @@ import '../services/user_service.dart';
 import '../widget/custom_button.dart';
 import 'person_detail.dart';
 import 'setting.dart';
+import '../login/login.dart';
 
 class PersonPage extends StatelessWidget {
   const PersonPage({super.key});
@@ -117,6 +118,30 @@ class PersonPage extends StatelessWidget {
                       Navigator.push(
                         context,
                         MaterialPageRoute(builder: (_) => const SettingPage()),
+                      );
+                    },
+                  ),
+                  OptionCard(
+                    icon: Icons.logout,
+                    title: 'Đăng xuất',
+                    color: Colors.redAccent,
+                    onTap: () {
+                      // Gọi hàm logout từ UserService
+                      context.read<UserService>().logout();
+
+                      // Quay lại màn hình login
+                      Navigator.of(context).pushReplacement(
+                        MaterialPageRoute(
+                          builder: (_) => const LoginPage(),
+                        ),
+                      );
+
+                      // Hiện thông báo
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        const SnackBar(
+                          content: Text('Bạn đã đăng xuất'),
+                          backgroundColor: Colors.green,
+                        ),
                       );
                     },
                   ),

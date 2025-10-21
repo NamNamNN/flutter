@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../services/user_service.dart';
 import '../widget/custom_button.dart';
-import '../screens/home.dart';
+import '../screens/home_page.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -27,7 +27,7 @@ class _LoginPageState extends State<LoginPage> {
             flex: 1,
             child: Center(
               child: Text(
-                "QUẢN LÝ THƯ VIỆN",
+                "QUẢN LÝ KHO HÀNG",
                 style: const TextStyle(
                   color: Colors.white,
                   fontSize: 24,
@@ -76,7 +76,7 @@ class _LoginPageState extends State<LoginPage> {
                         // Đăng nhập thành công -> chuyển sang main home
                         Navigator.pushReplacement(
                           context,
-                          MaterialPageRoute(builder: (_) => const Home()),
+                          MaterialPageRoute(builder: (_) => const HomePage()),
                         );
                       } else {
                         // Thông báo lỗi

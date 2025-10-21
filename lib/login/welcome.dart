@@ -49,7 +49,7 @@ class WelcomePage extends StatelessWidget {
 
                   // Dòng chào mừng
                   const Text(
-                    'Chào mừng đến với quản lý thư viện',
+                    'Chào mừng đến với quản lý kho hàng',
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
